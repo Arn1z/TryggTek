@@ -1,0 +1,1 @@
+export function checkSms(text:string):string[]; export function checkUrl(text:string):{host:string;flags:string[]};
